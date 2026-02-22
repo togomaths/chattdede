@@ -1,0 +1,59 @@
+---
+avatar: https://via.placeholder.com/100?text=🍔
+avatarCercle: true
+couleur: "#28a745"
+titre: Assistant Restaurant
+contenuDynamique: true
+---
+
+# Assistant Restaurant
+
+**Bienvenue !** Que souhaitez-vous aujourd'hui ?  
+Choisissez une option :
+
+1) [Voir le menu](menu)
+2) [Commander](commander)
+3) [Informations](infos)
+4) [Quitter](fin)
+
+## menu
+Voici notre **menu du jour** :
+
+### 🍔 Burgers
+- Classique : 12€
+- Végé : 14€
+
+### 🍟 Accompagnements
+- Frites : 4€
+- Salade : 5€
+
+Que faire ensuite ?  
+1) [Commander](commander)  
+2) [Retour accueil](Assistant Restaurant)
+
+## commander
+**Super choix !** Quel plat ?  
+**Dites-moi votre nom pour la commande :** (tapez-le)
+
+1) [Burger Classique](@nomcomplet = Burger Classique de @nom | confirmer)
+2) [Burger Végé](@nomcomplet = Burger Végé de @nom | confirmer)
+3) [@GETnom ? Annuler](Assistant Restaurant)
+
+## confirmer
+✅ **Commande validée** pour **@nomcomplet** !  
+**Total : 16€**  
+On prépare ça dans 10 min. [@GETnom], merci !
+
+1) [Nouvelle commande](commander)
+2) [Retour menu](menu)
+
+## infos
+**Horaires** : 11h-22h tous les jours.  
+**Adresse** : 123 Rue Exemple, Lomé.  
+**Paiement** : CB, espèces, mobile money.
+
+1) [Retour accueil](Assistant Restaurant)
+
+## fin
+**À bientôt @GETnom !** 😊  
+*Bot par ChatMD*

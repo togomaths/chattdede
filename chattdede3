@@ -1,0 +1,52 @@
+---
+avatar: https://via.placeholder.com/100?text=🧠
+avatarCercle: true
+couleur: "#ffc107"
+titre: Quiz Mathématiques
+contenuDynamique: true
+---
+
+# Quiz Mathématiques
+
+**Bonjour !** Prêt pour un quiz ?  
+Tapez votre **nom** puis répondez.
+
+[@GETnom ? Commencer le quiz !]
+
+1) [Lancer quiz](quiz1)
+
+## quiz1
+**Question 1 :** 5 + 7 = ?  
+Tapez votre réponse (chiffre) :
+
+[@score = 0]
+
+## quiz2
+@if: @reponse == 12
+✅ **Bravo @nom !** C'est correct. (@score = @score + 1)
+@else
+❌ Raté @nom. La réponse était 12. (@score = @score + 0)
+@endif
+
+**Question 2 :** 8 × 3 = ?  
+Tapez votre réponse :
+
+## quiz3
+@if: @reponse == 24
+✅ **Exact @nom !** Bien joué. (@score = @score + 1)
+@else
+❌ Non @nom. C'est 24. (@score = @score + 0)
+@endif
+
+**Résultat final :** @nom, vous avez **@score/2** points !
+
+@if: @score == 2
+🎉 **Parfait !** Vous êtes un as des maths !
+@elseif: @score == 1
+👍 **Pas mal !** Une bonne première tentative.
+@else
+😅 **Continuez à pratiquer @nom !**
+@endif
+
+1) [Rejouer](quiz1)
+2) [Accueil](Quiz Mathématiques)

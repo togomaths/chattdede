@@ -11,7 +11,7 @@ contenuDynamique: true
 **Bienvenue !** Que souhaitez-vous aujourd'hui ?  
 Choisissez une option :
 
-1) [Voir le menu](menu)
+1. [Voir le menu](menu)
 2) [Commander](commander)
 3) [Informations](infos)
 4) [Quitter](fin)
